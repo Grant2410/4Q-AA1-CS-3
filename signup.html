@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Path to Wellness</title>
+</head>
+<body>
+
+    <div class="form-container">
+        <h1>🌿 Join the Path to Wellness!</h1>
+        <p>Start your healthy lifestyle journey today.</p>
+
+        <form onsubmit="return validateForm()">
+            
+            <fieldset>
+                <legend>Basic Information</legend>
+                
+                <label>Full Name:</label>
+                <input type="text" id="fullName" placeholder="Enter your name">
+                <span id="nameError" class="error"></span><br>
+
+                <label>Birthdate:</label>
+                <input type="date" id="birthdate">
+                <span id="bdateError" class="error"></span><br>
+
+                <label>Sex:</label>
+                <input type="radio" name="sex" value="male"> Male
+                <input type="radio" name="sex" value="female"> Female
+                <span id="sexError" class="error"></span><br>
+
+                <label>Email:</label>
+                <input type="email" id="email" onfocus="this.style.backgroundColor='#e8f5e9'">
+                <span id="emailError" class="error"></span><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Account Details</legend>
+
+                <label>Username:</label>
+                <input type="text" id="username" placeholder="8-20 letters/numbers">
+                <span id="userError" class="error"></span><br>
+
+                <label>Password:</label>
+                <input type="password" id="password" placeholder="Complex password">
+                <span id="passError" class="error"></span><br>
+
+                <label>Confirm Password:</label>
+                <input type="password" id="confirmPass">
+                <span id="confirmError" class="error"></span><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Wellness Goals</legend>
+
+                <label>What is your primary wellness goal?</label>
+                <select id="healthInterest">
+                    <option value="fitness">Physical Fitness</option>
+                    <option value="diet">Eating Healthier</option>
+                    <option value="mental">Mental Health & Chill</option>
+                </select>
+                <span id="topic1Error" class="error"></span><br>
+
+                <label>Select your current healthy habits (Check all that apply):</label><br>
+                <input type="checkbox" name="habits" value="water"> Drinking lots of water<br>
+                <input type="checkbox" name="habits" value="sleep"> Sleeping 8 hours<br>
+                <input type="checkbox" name="habits" value="active"> Staying active<br>
+                <span id="topic2Error" class="error"></span><br>
+
+                <label>What's your favorite healthy snack?</label>
+                <input type="text" id="favSnack" placeholder="e.g. Apple, Almonds">
+                <span id="topic3Error" class="error"></span><br>
+            </fieldset>
+
+            <button type="submit" class="submit-btn">Join us and stay healthy! 🐢</button>
+            <span id="successMsg" class="success"></span>
+            
+            <div class="home-link">
+                <a href="https://grant2410.github.io/CS-AA-2Q-PROJECT/">⬅ Back to Path to Wellness Homepage</a>
+            </div>
+        </form>
+    </div>
+
+    <style>
+       
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e0f2f1;
+    color: #2e7d32;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.form-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 600px;
+}
+
+h1 {
+    text-align: center;
+    color: #1b5e20;
+}
+
+fieldset {
+    border: 2px solid #81c784;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+legend {
+    font-weight: bold;
+    color: #388e3c;
+    padding: 0 5px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="date"],
+select {
+    width: 90%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #a5d6a7;
+    border-radius: 4px;
+}
+
+.error {
+    color: #d32f2f;
+    font-size: 0.85em;
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+.success {
+    color: #388e3c;
+    font-size: 1.1em;
+    font-weight: bold;
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.submit-btn {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1em;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+}
+
+.submit-btn:hover {
+    background-color: #43a047;
+}
+
+.home-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.home-link a {
+    color: #2e7d32;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.home-link a:hover {
+    text-decoration: underline;
+}
+    </style>
+
+    <script src="script.js"></script>
+</body>
+</html>
